@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+/* Drawer slide-in animation */
+@keyframes slideInRight {
+  from { transform: translateX(100%); }
+  to   { transform: translateX(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+.drawer-slide-in {
+  animation: slideInRight 0.25s ease;
+}
+.overlay-fade-in {
+  animation: fadeIn 0.2s ease;
+}
