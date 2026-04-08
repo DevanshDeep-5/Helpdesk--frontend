@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import axios from 'axios';
 
-const API_URL = 'http://localhost:5000/api/knowledge';
+const API_URL = 'https://helpdesk-backend-1-l7fw.onrender.com/api/knowledge';
 
 const initialForm = {
   inquiry: '',
