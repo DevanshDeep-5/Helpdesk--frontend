@@ -156,7 +156,6 @@ function CreateDrawer({ onClose, onSaved }) {
           >
             {saving ? 'Saving...' : 'Save to KB'}
           </button>
-
         </div>
       </div>
     </>
