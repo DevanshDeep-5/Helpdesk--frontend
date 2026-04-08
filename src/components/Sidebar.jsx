@@ -2,18 +2,18 @@ const sections = [
   {
     title: 'Ticket Views',
     items: [
-      { label: 'My Tickets',   count: 9,     id: 'my-tickets' },
-      { label: 'Past Due',     count: 4,     id: 'past-due' },
-      { label: 'High Priority',count: 11,    id: 'high-priority' },
-      { label: 'Unassigned',   count: 98,    id: 'unassigned' },
-      { label: 'All Tickets',  count: 2192,  id: 'all-tickets' },
+      { label: 'My Tickets', count: 9, id: 'my-tickets' },
+      { label: 'Past Due', count: 4, id: 'past-due' },
+      { label: 'High Priority', count: 15, id: 'high-priority' },
+      { label: 'Unassigned', count: 98, id: 'unassigned' },
+      { label: 'All Tickets', count: 2192, id: 'all-tickets' },
     ],
   },
 ];
 
 const bottomItems = [
   { label: 'Live Chats', icon: '💬', id: 'live-chats' },
-  { label: 'Boards',     icon: '📋', id: 'boards' },
+  { label: 'Boards', icon: '📋', id: 'boards' },
 ];
 
 function Sidebar({ activeItem, onItemClick }) {
@@ -30,17 +30,15 @@ function Sidebar({ activeItem, onItemClick }) {
             <button
               key={item.id}
               onClick={() => onItemClick(item.id)}
-              className={`w-full flex items-center justify-between px-3 py-1.5 text-xs transition-colors ${
-                activeItem === item.id
+              className={`w-full flex items-center justify-between px-3 py-1.5 text-xs transition-colors ${activeItem === item.id
                   ? 'bg-blue-600 text-white font-semibold'
                   : 'text-gray-300 hover:bg-white/10'
-              }`}
+                }`}
             >
               <span>{item.label}</span>
               {item.count !== null && (
-                <span className={`text-[10px] font-bold px-1.5 py-0.5 rounded ${
-                  activeItem === item.id ? 'bg-white/20 text-white' : 'text-gray-400'
-                }`}>
+                <span className={`text-[10px] font-bold px-1.5 py-0.5 rounded ${activeItem === item.id ? 'bg-white/20 text-white' : 'text-gray-400'
+                  }`}>
                   {item.count.toLocaleString()}
                 </span>
               )}
@@ -54,11 +52,10 @@ function Sidebar({ activeItem, onItemClick }) {
           <button
             key={item.id}
             onClick={() => onItemClick(item.id)}
-            className={`w-full flex items-center gap-2 px-3 py-1.5 text-xs transition-colors ${
-              activeItem === item.id
+            className={`w-full flex items-center gap-2 px-3 py-1.5 text-xs transition-colors ${activeItem === item.id
                 ? 'bg-blue-600 text-white'
                 : 'text-gray-400 hover:bg-white/10'
-            }`}
+              }`}
           >
             <span className="text-sm">{item.icon}</span>
             <span>{item.label}</span>
